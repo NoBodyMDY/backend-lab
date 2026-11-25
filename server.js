@@ -131,9 +131,9 @@ app.delete("/api/products/:id", (req, res) => {
 });
 
 // Start Server
-app.listen(3000, () => {
-    console.log("----------------------------");
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () => {
     console.log("Backend Server Started!");
-    console.log("http://localhost:3000");
-    console.log("----------------------------");
+    console.log("Port: " + PORT);
 });
